@@ -7,9 +7,6 @@
 
 <h1 align="center">Hi there, I'm Thu! 👋</h1>
 
-<h3 align="center">
-  Information Systems Student at UIT
-</h3>
 
 <!-- ==================== ABOUT ME ==================== -->
 
