@@ -15,14 +15,31 @@
 
 ## 🌿 About Me
 
-<img align="right" src="./panda.gif" width="240" alt="Panda Coding" />
+<img align="right" src="./panda.gif" width="330" alt="Panda Coding" />
 
-- 🎓 Information Systems student at the University of Information Technology (UIT).
-- ☕ Java is my primary programming language.
-- 🗄️ Strong foundation in SQL and relational databases.
-- 💻 Interested in Web Development and Database Management.
-- 📊 Exploring Data Analytics and Machine Learning with Python.
-- 📋 Familiar with Jira and Microsoft Excel for project tracking.
+<p>
+  <sub>🎓 Information Systems student at UIT.</sub>
+</p>
+
+<p>
+  <sub>☕ Java is my primary programming language.</sub>
+</p>
+
+<p>
+  <sub>🗄️ Strong foundation in SQL and relational databases.</sub>
+</p>
+
+<p>
+  <sub>💻 Interested in Web Development and Database Management.</sub>
+</p>
+
+<p>
+  <sub>📊 Exploring Data Analytics and Machine Learning with Python.</sub>
+</p>
+
+<p>
+  <sub>📋 Familiar with Jira and Excel for project tracking.</sub>
+</p>
 
 <br clear="both" />
 
@@ -137,4 +154,3 @@
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:183D2D,50:39785B,100:91B69A&height=100&section=footer" alt="Footer" />
 </p>
-
