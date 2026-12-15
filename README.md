@@ -105,14 +105,25 @@
     alt="Most Used Languages" />
 </p>
 
-<!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
 
-## 📈 Contribution Activity
+---
+
+<!-- ==================== CONNECT WITH ME ==================== -->
+
+## 🤝 Connect with Me
 
 <p align="center">
-  <img width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=thule05&bg_color=00000000&color=75A98B&line=75A98B&point=B7D5B8&area=true&hide_border=true"
-    alt="Contribution Activity Graph" />
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/thu-le-a7950a28b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/thule05">
+    <img src="https://img.shields.io/badge/GitHub-25292E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 ---
@@ -126,3 +137,4 @@
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:183D2D,50:39785B,100:91B69A&height=100&section=footer" alt="Footer" />
 </p>
+
