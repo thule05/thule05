@@ -1,6 +1,3 @@
-
-<!-- ==================== HEADER ==================== -->
-
 <p align="center">
   <img src="./banner.gif" width="100%" alt="Bamboo Forest Banner" />
 </p>
@@ -8,14 +5,12 @@
 <h1 align="center">Hi there, I'm Thu! 👋</h1>
 
 
-<!-- ==================== ABOUT ME ==================== -->
-
 ## 🌿 About Me
 
 <img align="right" src="./panda.gif" width="330" alt="Panda Coding" />
 
 <p>
-  <sub>🎓 Information Systems student at UIT.</sub>
+  <sub>🎓 I'm currently studying Information Systems at UIT.</sub>
 </p>
 
 <p>
@@ -42,7 +37,6 @@
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
 
 ## 🛠️ Languages & Tools
 
@@ -84,8 +78,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/XGBoost-39785B?style=for-the-badge" height="36" alt="XGBoost" />
 </p>
 
 ### Development Tools
@@ -106,8 +98,6 @@
 
 ---
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
-
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -121,8 +111,6 @@
 
 
 ---
-
-<!-- ==================== CONNECT WITH ME ==================== -->
 
 ## 🤝 Connect with Me
 
@@ -141,8 +129,6 @@
 </p>
 
 ---
-
-<!-- ==================== FOOTER ==================== -->
 
 <p align="center">
   <i>Thank you for visiting my profile! 🐼</i>
